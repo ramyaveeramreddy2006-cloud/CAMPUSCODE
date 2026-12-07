@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "last_updated": "2026-12-06T12:25:00.078106+00:00",
+  "last_updated": "2026-12-07T14:00:32.987121+00:00",
   "total_students": 10,
   "source_status": {
     "usernames.csv": "loaded:10",
@@ -46,7 +46,7 @@
       "rank": 1,
       "sync_status": "Direct-Synced",
       "errors": "",
-      "last_synced": "2026-12-06T12:24:56.233145+00:00"
+      "last_synced": "2026-12-07T14:00:29.147279+00:00"
     },
     {
       "email": "student01@university.edu",
@@ -84,7 +84,7 @@
       "rank": 2,
       "sync_status": "Direct-Synced",
       "errors": "",
-      "last_synced": "2026-12-06T12:24:46.603368+00:00"
+      "last_synced": "2026-12-07T14:00:19.730393+00:00"
     },
     {
       "email": "student04@university.edu",
@@ -122,7 +122,7 @@
       "rank": 3,
       "sync_status": "Direct-Synced",
       "errors": "",
-      "last_synced": "2026-12-06T12:24:51.199326+00:00"
+      "last_synced": "2026-12-07T14:00:23.533267+00:00"
     },
     {
       "email": "student07@university.edu",
@@ -160,7 +160,7 @@
       "rank": 4,
       "sync_status": "Direct-Synced",
       "errors": "",
-      "last_synced": "2026-12-06T12:24:54.938697+00:00"
+      "last_synced": "2026-12-07T14:00:26.934382+00:00"
     },
     {
       "email": "student05@university.edu",
@@ -198,7 +198,7 @@
       "rank": 5,
       "sync_status": "Direct-Synced",
       "errors": "",
-      "last_synced": "2026-12-06T12:24:52.414360+00:00"
+      "last_synced": "2026-12-07T14:00:24.674194+00:00"
     },
     {
       "email": "student02@university.edu",
@@ -236,7 +236,7 @@
       "rank": 6,
       "sync_status": "Pending / Missing",
       "errors": "Codolio unavailable and direct fallback returned no metrics",
-      "last_synced": "2026-12-06T12:24:47.968006+00:00"
+      "last_synced": "2026-12-07T14:00:20.929765+00:00"
     },
     {
       "email": "student03@university.edu",
@@ -274,7 +274,7 @@
       "rank": 7,
       "sync_status": "Pending / Missing",
       "errors": "Codolio unavailable and direct fallback returned no metrics",
-      "last_synced": "2026-12-06T12:24:49.976650+00:00"
+      "last_synced": "2026-12-07T14:00:22.169105+00:00"
     },
     {
       "email": "student06@university.edu",
@@ -312,7 +312,7 @@
       "rank": 8,
       "sync_status": "Pending / Missing",
       "errors": "Codolio unavailable and direct fallback returned no metrics",
-      "last_synced": "2026-12-06T12:24:53.700676+00:00"
+      "last_synced": "2026-12-07T14:00:25.826357+00:00"
     },
     {
       "email": "student09@university.edu",
@@ -350,7 +350,7 @@
       "rank": 9,
       "sync_status": "Pending / Missing",
       "errors": "Codolio unavailable and direct fallback returned no metrics",
-      "last_synced": "2026-12-06T12:24:57.389759+00:00"
+      "last_synced": "2026-12-07T14:00:30.366513+00:00"
     },
     {
       "email": "student10@university.edu",
@@ -388,7 +388,7 @@
       "rank": 10,
       "sync_status": "Pending / Missing",
       "errors": "Codolio unavailable and direct fallback returned no metrics",
-      "last_synced": "2026-12-06T12:24:58.932497+00:00"
+      "last_synced": "2026-12-07T14:00:31.569909+00:00"
     }
   ]
 }
