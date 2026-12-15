@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "last_updated": "2026-12-14T19:54:21.245448+00:00",
+  "last_updated": "2026-12-15T23:40:08.447017+00:00",
   "total_students": 10,
   "source_status": {
     "usernames.csv": "loaded:10",
@@ -10,6 +10,44 @@
   },
   "merge_conflicts": [],
   "leaderboard": [
+    {
+      "email": "student01@university.edu",
+      "username": "Arjun Reddy",
+      "roll_number": "23AIML001",
+      "year": "III",
+      "section": "A",
+      "branch": "AIML",
+      "codolio_handle": "arjun-reddy",
+      "leetcode_handle": "arjun23",
+      "codeforces_handle": "arjun_cf",
+      "codechef_handle": "arjun_cc",
+      "gfg_handle": "arjun_gfg",
+      "github_handle": "arjun-dev",
+      "total_solved": 0,
+      "easy_solved": 0,
+      "medium_solved": 0,
+      "hard_solved": 0,
+      "leetcode_rating": 0,
+      "codeforces_rating": 1572,
+      "codechef_rating": 0,
+      "contest_rating": 1572,
+      "active_days": 0,
+      "current_streak": 0,
+      "leetcode_score": 0.0,
+      "codeforces_score": 786.0,
+      "codechef_score": 0.0,
+      "gfg_score": 0.0,
+      "codolio_score": 0.0,
+      "best_platform_score": 786.0,
+      "average_platform_score": 786.0,
+      "rank_score": 786.0,
+      "github_public_repos": 0,
+      "github_followers": 1,
+      "rank": 1,
+      "sync_status": "Direct-Synced",
+      "errors": "",
+      "last_synced": "2026-12-15T23:39:53.870439+00:00"
+    },
     {
       "email": "student08@university.edu",
       "username": "Harsha Vardhan",
@@ -43,48 +81,10 @@
       "rank_score": 782.5,
       "github_public_repos": 0,
       "github_followers": 0,
-      "rank": 1,
-      "sync_status": "Direct-Synced",
-      "errors": "",
-      "last_synced": "2026-12-14T19:54:17.228238+00:00"
-    },
-    {
-      "email": "student01@university.edu",
-      "username": "Arjun Reddy",
-      "roll_number": "23AIML001",
-      "year": "III",
-      "section": "A",
-      "branch": "AIML",
-      "codolio_handle": "arjun-reddy",
-      "leetcode_handle": "arjun23",
-      "codeforces_handle": "arjun_cf",
-      "codechef_handle": "arjun_cc",
-      "gfg_handle": "arjun_gfg",
-      "github_handle": "arjun-dev",
-      "total_solved": 0,
-      "easy_solved": 0,
-      "medium_solved": 0,
-      "hard_solved": 0,
-      "leetcode_rating": 0,
-      "codeforces_rating": 1307,
-      "codechef_rating": 0,
-      "contest_rating": 1307,
-      "active_days": 0,
-      "current_streak": 0,
-      "leetcode_score": 0.0,
-      "codeforces_score": 653.5,
-      "codechef_score": 0.0,
-      "gfg_score": 0.0,
-      "codolio_score": 0.0,
-      "best_platform_score": 653.5,
-      "average_platform_score": 653.5,
-      "rank_score": 653.5,
-      "github_public_repos": 0,
-      "github_followers": 1,
       "rank": 2,
       "sync_status": "Direct-Synced",
       "errors": "",
-      "last_synced": "2026-12-14T19:54:07.181874+00:00"
+      "last_synced": "2026-12-15T23:40:04.179270+00:00"
     },
     {
       "email": "student04@university.edu",
@@ -122,7 +122,7 @@
       "rank": 3,
       "sync_status": "Direct-Synced",
       "errors": "",
-      "last_synced": "2026-12-14T19:54:11.425108+00:00"
+      "last_synced": "2026-12-15T23:39:58.359674+00:00"
     },
     {
       "email": "student07@university.edu",
@@ -160,7 +160,7 @@
       "rank": 4,
       "sync_status": "Direct-Synced",
       "errors": "",
-      "last_synced": "2026-12-14T19:54:15.881550+00:00"
+      "last_synced": "2026-12-15T23:40:02.784473+00:00"
     },
     {
       "email": "student05@university.edu",
@@ -198,7 +198,7 @@
       "rank": 5,
       "sync_status": "Direct-Synced",
       "errors": "",
-      "last_synced": "2026-12-14T19:54:13.183778+00:00"
+      "last_synced": "2026-12-15T23:39:59.881700+00:00"
     },
     {
       "email": "student02@university.edu",
@@ -236,7 +236,7 @@
       "rank": 6,
       "sync_status": "Pending / Missing",
       "errors": "Codolio unavailable and direct fallback returned no metrics",
-      "last_synced": "2026-12-14T19:54:08.684739+00:00"
+      "last_synced": "2026-12-15T23:39:55.437105+00:00"
     },
     {
       "email": "student03@university.edu",
@@ -274,7 +274,7 @@
       "rank": 7,
       "sync_status": "Pending / Missing",
       "errors": "Codolio unavailable and direct fallback returned no metrics",
-      "last_synced": "2026-12-14T19:54:10.060888+00:00"
+      "last_synced": "2026-12-15T23:39:56.874876+00:00"
     },
     {
       "email": "student06@university.edu",
@@ -312,7 +312,7 @@
       "rank": 8,
       "sync_status": "Pending / Missing",
       "errors": "Codolio unavailable and direct fallback returned no metrics",
-      "last_synced": "2026-12-14T19:54:14.501670+00:00"
+      "last_synced": "2026-12-15T23:40:01.280398+00:00"
     },
     {
       "email": "student09@university.edu",
@@ -350,7 +350,7 @@
       "rank": 9,
       "sync_status": "Pending / Missing",
       "errors": "Codolio unavailable and direct fallback returned no metrics",
-      "last_synced": "2026-12-14T19:54:18.524521+00:00"
+      "last_synced": "2026-12-15T23:40:05.593488+00:00"
     },
     {
       "email": "student10@university.edu",
@@ -388,7 +388,7 @@
       "rank": 10,
       "sync_status": "Pending / Missing",
       "errors": "Codolio unavailable and direct fallback returned no metrics",
-      "last_synced": "2026-12-14T19:54:19.860112+00:00"
+      "last_synced": "2026-12-15T23:40:07.020664+00:00"
     }
   ]
 }
